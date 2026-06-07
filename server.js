@@ -1,15 +1,9 @@
-const express = require("express");
-//npm se express ko call kr diya 
+// yaha server run karega
 
-//saari powers express function ki app variable mei daal denge
-const app = express();
+const app = require("./src/app");
 
-app.get("/", (req,res) => {
-    res.send("or bhai");
+// const app = express();
+
+app.listen(8000, ()=>{
+    console.log("server is running on port 8000");
 })
-
-app.get("/x", (req,res) => {
-    res.send("x");
-})
-
-app.listen(5000);
